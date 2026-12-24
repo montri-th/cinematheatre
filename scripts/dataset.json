@@ -1,0 +1,188 @@
+{
+ "registryId": "research.TH.cinema_theatre",
+ "datasetKey": "cinemaTheatre",
+ "datasetName": "CityMETER Cinema and Theatre Thailand",
+ "nameTh": "โรงภาพยนตร์และโรงละคร",
+ "masterTitle": "CityMETER Cinema and theatre Thailand — Research Master",
+ "tabs": {
+  "stores": "02_STORES",
+  "brands": "01_BRANDS",
+  "venues": "07_SHOPPING_CENTERS"
+ },
+ "id": {
+  "store": "outlet_id",
+  "brand": "brand_id"
+ },
+ "addressColumns": [
+  "address",
+  "host_address"
+ ],
+ "listed": [
+  {
+   "count_role": [
+    "source_distinct_site_candidate"
+   ]
+  }
+ ],
+ "reviewFrom": [
+  "count_role"
+ ],
+ "segments": [
+  {
+   "key": "chain",
+   "th": "โรงภาพยนตร์เครือใหญ่",
+   "short": "เครือใหญ่",
+   "en": "National cinema chains",
+   "shortEn": "Chains",
+   "when": [
+    {
+     "segment": [
+      "cinema_network_banner",
+      "commercial_cinema_chain",
+      "screening_network_lead"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "regional",
+   "th": "โรงภาพยนตร์เครือภูมิภาค",
+   "short": "เครือภูมิภาค",
+   "en": "Regional cinema chains",
+   "shortEn": "Regional",
+   "when": [
+    {
+     "segment": [
+      "regional_cinema_chain"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "independent",
+   "th": "โรงภาพยนตร์อิสระและห้องฉายขนาดเล็ก",
+   "short": "อิสระ",
+   "en": "Independent cinemas and screening rooms",
+   "shortEn": "Independent",
+   "when": [
+    {
+     "segment": [
+      "art_institution_permanent_screening_room",
+      "converted_heritage_cinema_hotel",
+      "cultural_centre_cinema",
+      "cultural_centre_cinema_and_performance",
+      "former_microcinema",
+      "heritage_cinema_seasonal_screenings",
+      "historical_cinema",
+      "historical_independent_cinema",
+      "historical_regional_cinema_chain",
+      "independent_artspace_with_screenings",
+      "independent_cinema",
+      "institutional_cinema_auditorium",
+      "microcinema_candidate",
+      "microcinema_collective_or_venue_candidate",
+      "mixed_use_heritage_cinema_performance_site",
+      "mixed_use_screening_lead",
+      "mixed_use_screening_space_candidate",
+      "permanent_artspace_with_screenings",
+      "permanent_independent_cinema",
+      "permanent_microcinema",
+      "permanent_microcinema_and_winebar",
+      "permanent_nonprofit_cinema",
+      "private_members_microcinema",
+      "public_film_archive_cinema_campus",
+      "screening_space_or_collective_candidate"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "theatre",
+   "th": "โรงละครและหอแสดง",
+   "short": "โรงละคร",
+   "en": "Theatres and performance halls",
+   "shortEn": "Theatres",
+   "when": [
+    {
+     "segment": [
+      "academic_concert_and_music_theatre_hall",
+      "academic_music_auditorium",
+      "academic_theatre",
+      "academic_traditional_performance_theatre",
+      "arts_centre_performing_spaces",
+      "commercial_cultural_theatre",
+      "commercial_proscenium",
+      "community_theatre_education",
+      "community_traditional_shadow_theatre",
+      "heritage_performing_arts_theatre",
+      "historical_independent_theatre",
+      "historical_or_suspended_commercial_theatre",
+      "historical_resident_cultural_show",
+      "independent_artspace_performance",
+      "independent_black_box",
+      "independent_dance_theatre",
+      "independent_performing_arts_centre",
+      "independent_performing_arts_space",
+      "institutional_theatre",
+      "multipurpose_arts_forum",
+      "multipurpose_convention_performance_venue",
+      "multipurpose_institutional_performance_space",
+      "multipurpose_live_entertainment_arena",
+      "multipurpose_live_entertainment_hall",
+      "multipurpose_performance_hall",
+      "public_institutional_theatre",
+      "public_national_theatre",
+      "public_performing_arts_centre",
+      "resident_cabaret_theatre",
+      "resident_cultural_show_complex",
+      "resident_cultural_show_in_theme_park",
+      "resident_cultural_show_theatre",
+      "resident_parade_theatre_in_theme_park",
+      "school_performing_arts_theatre"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "other",
+   "th": "สถานที่อื่นในทะเบียน",
+   "short": "อื่น ๆ",
+   "en": "Other venues",
+   "shortEn": "Other",
+   "rest": true
+  }
+ ],
+ "point": {
+  "strict": true,
+  "own": [
+   "published_point_cited",
+   "osm_element_matched",
+   "address_point_matched"
+  ],
+  "host": [
+   "host_venue_linked"
+  ]
+ },
+ "venueLinks": [
+  {
+   "id": "common_retail_venue_ids",
+   "status": "common_retail_venue_link_status",
+   "ok": [
+    "host_venue_linked",
+    "host_identity_verified_no_selected_point"
+   ]
+  }
+ ],
+ "personLabel": "โรงภาพยนตร์ (ไม่แสดงชื่อบุคคล)",
+ "grain": "one listing of the research master (02_STORES): a cinema or theatre site a source lists — an operator's own page or a venue's own page — not a field-verified site",
+ "countRuleTh": "นับหนึ่งรายการต่อสถานที่ฉายภาพยนตร์หรือโรงละครที่แหล่งยังระบุ ที่ระบุจังหวัดได้ ไม่รวมแห่งที่เลิกหรือปิดแล้ว",
+ "countRuleEn": "One count per cinema or theatre site a source still lists, with a province; sites that have closed are not counted.",
+ "limitations": [
+  "Listings are source observations (operators' own pages and venues' own pages), not field-verified operating cinemas and theatres.",
+  "Coverage is what the research collected, not a census of every one of the cinemas and theatres in Thailand.",
+  "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+  "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
+  "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
+  "Do not infer sales, footfall, income or demand from presence."
+ ]
+}
