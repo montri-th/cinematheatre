@@ -1,0 +1,2068 @@
+{
+ "version": "2026-12-25-r1",
+ "createdOn": "2026-12-25",
+ "count": 75,
+ "files": 56,
+ "publicationBasis": {
+  "kind": "brand_identity_display_at_the_owners_request",
+  "scope": "Identify brands on pins, lists and details of this demo.",
+  "rightsStatement": "Brand marks remain the property of their owners. Collecting a file and showing it to identify a brand in this demo is not a trademark licence and implies no endorsement."
+ },
+ "rule": "Each mark is a rendition of the file the research register records for the brand (SHA-256 checked): scaled down uniformly to at most 160 px on its longer side, never enlarged, cropped, recoloured or traced; WebP or PNG, whichever is smaller; an SVG of at most 30,000 bytes is carried as it is. Backing plates: 57 on LDS surface-soft stone #E5E9E6, 2 on white #FFFFFF, 16 on dark #182327.",
+ "renditionRule": "r3-side160-svg30000-q90-ceil12000",
+ "masterExportSha256": "c0921d4b916fc96a185c0052ec2de6e763b01a70e5e47ce52bc119052c0ca687",
+ "outputs": [
+  {
+   "path": "assets/brand-logos.svg",
+   "sha256": "9c43e873ef0c7910fecc29bc10428f1b9efd641d8d3c9da41bc194243b2f6754",
+   "bytes": 590134,
+   "symbols": 56
+  }
+ ],
+ "coverage": {
+  "brandsOnPage": 151,
+  "brandsInRegisterTab": 151,
+  "marksShown": 75,
+  "ownMark": 39,
+  "otherPartyMark": 36,
+  "byRole": {
+   "brand": 39,
+   "parent": 24,
+   "shared_banner": 12
+  },
+  "notShown": {
+   "no_file_in_register": 76
+  },
+  "brandsWithoutRegisterRow": 0,
+  "registerBrandsWithoutListing": 16,
+  "sourceLinksWithheld": {}
+ },
+ "inputs": [
+  {
+   "originalSHA256": "028a2e231f2fb8fe31a023599f2de9681edb1421d9ef675449eee173738945c6",
+   "originalBytes": 173309,
+   "originalMime": "image/png",
+   "originalWidth": 3426,
+   "originalHeight": 3252,
+   "renditionSHA256": "5210d8a9fa27ca88aba7fec631e14982c0f5dd0e618c5d241c5f29960f0e058a",
+   "renditionBytes": 8696,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 152,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-028a2e231f2fb8fe-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "THR-B-MITRTOWN-HALL",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "08d5d718d42329237b8f6fcddf3f9d28e215cffbd20b84377b976910544b8fed",
+   "originalBytes": 13444,
+   "originalMime": "image/png",
+   "originalWidth": 300,
+   "originalHeight": 82,
+   "renditionSHA256": "8e16f26640f82fb17012444e4a5c1142ce753b521578ac3e9fe5cafac340f26b",
+   "renditionBytes": 7152,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 44,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-08d5d718d4232923-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-TH-THEATRE-P019",
+     "role": "parent"
+    },
+    {
+     "id": "THR-B-BPI-SALAYA",
+     "role": "parent"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "19863cd511761acca43f37111f89f21b72fd1f97602e1fa8148986a146739b84",
+   "originalBytes": 2216,
+   "originalMime": "image/png",
+   "originalWidth": 42,
+   "originalHeight": 33,
+   "renditionSHA256": "9c046da8ef843a24f1089a680f86bf6b2e5ae73dd8341b9398c9f754604f1c4f",
+   "renditionBytes": 1038,
+   "renditionMime": "image/webp",
+   "renditionWidth": 42,
+   "renditionHeight": 33,
+   "rendition": "reencoded",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-19863cd511761acc-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "Major.Brand.Hatyai",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "1ddaa4c4f0080af627b31a51d27ea81251f4f2a434636ed3b1c382ba47d89200",
+   "originalBytes": 21259,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 172.0,
+   "originalHeight": 31.0,
+   "renditionSHA256": "1ddaa4c4f0080af627b31a51d27ea81251f4f2a434636ed3b1c382ba47d89200",
+   "renditionBytes": 21259,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 172.0,
+   "renditionHeight": 31.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-1ddaa4c4f0080af6-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-TH-THEATRE-P015",
+     "role": "parent"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "1df378fdec4acc7df00e5af0474ae8dcd5cca3c2d339b3633209bc9d03335fde",
+   "originalBytes": 32277,
+   "originalMime": "image/png",
+   "originalWidth": 512,
+   "originalHeight": 512,
+   "renditionSHA256": "341392e8bf86ee65b3777af996575553b5aba5405938ab42a64d965880e3ebfd",
+   "renditionBytes": 10402,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-1df378fdec4acc7d-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "REG-B02",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "1f8198cc732ec3dcca1e42bfe973787c4779c96145ac1d935e33442727bf3d63",
+   "originalBytes": 27760,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 159.0,
+   "originalHeight": 80.0,
+   "renditionSHA256": "1f8198cc732ec3dcca1e42bfe973787c4779c96145ac1d935e33442727bf3d63",
+   "renditionBytes": 27760,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 159.0,
+   "renditionHeight": 80.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-1f8198cc732ec3dc-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-TH-THEATRE-P013",
+     "role": "parent"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "211ae5b5b1b4e23b211d542349eae9fa30e3998223dfd9b5b58d4193db6afa78",
+   "originalBytes": 19418,
+   "originalMime": "image/png",
+   "originalWidth": 192,
+   "originalHeight": 192,
+   "renditionSHA256": "028e7fa28460dcf0ec54dfc092da92c62ff1a13ab572846ba4de3f1e5da5653c",
+   "renditionBytes": 7716,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-211ae5b5b1b4e23b-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-IND-008",
+     "role": "parent"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "2363494463de8cb15233e3fa95064f7d4d1493582b71f7c6ce46c9d56533c730",
+   "originalBytes": 60215,
+   "originalMime": "image/png",
+   "originalWidth": 800,
+   "originalHeight": 535,
+   "renditionSHA256": "c7c1bb60972bcade7b57f8ee69bacdcd77abb4f76e49c3e4c4a5dcd056ed3da6",
+   "renditionBytes": 5152,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 107,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-2363494463de8cb1-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-IND-007",
+     "role": "parent"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "29f02fe7ce809188df12e4f3cf790bd8869df5ba73f116c6175184818f17fe6f",
+   "originalBytes": 67750,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 126.0,
+   "originalHeight": 58.0,
+   "renditionSHA256": "dd777c7ae51845dec78bd242cdd0e4eda5e00650baf0a3ca5c9bbe0ffc904542",
+   "renditionBytes": 7310,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 74,
+   "rendition": "rasterised",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-29f02fe7ce809188-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "light_artwork_measured"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-TH-THEATRE-P020",
+     "role": "parent"
+    },
+    {
+     "id": "CIN-TH-THEATRE-P021",
+     "role": "parent"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "36796a6782902cc7c7127bbc5a248d1c75eaec93a128f0218d477737e4f4032f",
+   "originalBytes": 58153,
+   "originalMime": "image/jpeg",
+   "originalWidth": 345,
+   "originalHeight": 345,
+   "renditionSHA256": "e6f45dc1f1759fb57a8db178296103c71761ae5f5dc835fc3975d756bb1b78b9",
+   "renditionBytes": 13790,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-36796a6782902cc7-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "THR-B-TU-KITTIYAKARN",
+     "role": "parent"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "454767fa8081acd14b65d4c8f2f79732deb299a70a858ea100dc4e5adbdc94ab",
+   "originalBytes": 1781,
+   "originalMime": "image/png",
+   "originalWidth": 41,
+   "originalHeight": 41,
+   "renditionSHA256": "6f2956b7f17e3cd6607d02aac5f69b319bb5e324d58893da812d16b05996d962",
+   "renditionBytes": 1582,
+   "renditionMime": "image/webp",
+   "renditionWidth": 41,
+   "renditionHeight": 41,
+   "rendition": "reencoded",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-454767fa8081acd1-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "Major.Brand.Quartier",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "4951005b8860a42b5799f03d230882e15e5efc4f3a8e8e5da9808245fc908048",
+   "originalBytes": 38654,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 400.0,
+   "originalHeight": 126.0,
+   "renditionSHA256": "d21f9669a3d252e192442df587978517fc021f3535babc5ebd2ad088863ffb10",
+   "renditionBytes": 5552,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 50,
+   "rendition": "rasterised",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-4951005b8860a42b-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-TH-THEATRE-P042",
+     "role": "parent"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "4dae038369c4898c97ac761aaee8912bd39972ec980b57687680268339418f98",
+   "originalBytes": 7289,
+   "originalMime": "image/png",
+   "originalWidth": 371,
+   "originalHeight": 110,
+   "renditionSHA256": "6cd197db394b3d7e184b131325cac2f4a2a9b7f482864d955f8c6faeceae6dfd",
+   "renditionBytes": 3090,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 47,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-4dae038369c4898c-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-IND-001",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "4fbae35bc806cecfb56792a213def3741cdad4622614bcca63ef792ff3033780",
+   "originalBytes": 9023,
+   "originalMime": "image/png",
+   "originalWidth": 134,
+   "originalHeight": 66,
+   "renditionSHA256": "8a9e032d5edb03a71b69218c940d68e5e8e7250dd288a32e3bf2398ccdd23fb3",
+   "renditionBytes": 7172,
+   "renditionMime": "image/webp",
+   "renditionWidth": 134,
+   "renditionHeight": 66,
+   "rendition": "reencoded",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-4fbae35bc806cecf-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "Major.Brand.EGV",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "56a75550c4dca57ecee2fe6c8826ef455fac41d5e1b045faa42bc1c45b8a4acd",
+   "originalBytes": 4512,
+   "originalMime": "image/png",
+   "originalWidth": 145,
+   "originalHeight": 66,
+   "renditionSHA256": "724ebbc84757b34f8ce1d593c1e964950c3c531478160229c65bf2ee9d2cb805",
+   "renditionBytes": 2860,
+   "renditionMime": "image/webp",
+   "renditionWidth": 145,
+   "renditionHeight": 66,
+   "rendition": "reencoded",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-56a75550c4dca57e-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "register_dark_surface"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-TH-THEATRE-P026",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "593690ee8e52da31fd237b59fee04b6ed8e1f00dd3a8ac524b010fafbffc1481",
+   "originalBytes": 1950,
+   "originalMime": "image/png",
+   "originalWidth": 96,
+   "originalHeight": 32,
+   "renditionSHA256": "11ad3be3811184a9064a5eeb4c89c4d5e08bbf1a9566cc06e38b5e404a8c8c19",
+   "renditionBytes": 1204,
+   "renditionMime": "image/webp",
+   "renditionWidth": 96,
+   "renditionHeight": 32,
+   "rendition": "reencoded",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-593690ee8e52da31-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "light_artwork_measured"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-IND-005",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "5a451a34a3cb889884be042783682a569518feeafec6b26dec65b52ce56e99c4",
+   "originalBytes": 1279,
+   "originalMime": "image/png",
+   "originalWidth": 238,
+   "originalHeight": 29,
+   "renditionSHA256": "54b8cf3f2510d0db9386ba8e3bef92e2e782203b63336c61aba12ca270fd3a2f",
+   "renditionBytes": 1826,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 19,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-5a451a34a3cb8898-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-TH-THEATRE-P032",
+     "role": "parent"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "5cb41a3ee60f4d5f442c56c29ccbb63548a0442b5c50073e721994cbe9bcd308",
+   "originalBytes": 9808,
+   "originalMime": "image/png",
+   "originalWidth": 200,
+   "originalHeight": 120,
+   "renditionSHA256": "447edc0ac4c1910b9950b318198d299a19bc4704ffb4cfc29aef7a869283030f",
+   "renditionBytes": 9962,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 96,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-5cb41a3ee60f4d5f-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "THR-B-AUA-CNX",
+     "role": "parent"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "67e1f14e194d9068d28287b9edd7f1d0eda02a37c6cffd3215af88f7e0287515",
+   "originalBytes": 57154,
+   "originalMime": "image/png",
+   "originalWidth": 451,
+   "originalHeight": 358,
+   "renditionSHA256": "a1f0da7430e0001b8ec3e0bb90083ee7277320fcfcab321210fe8f3c4af98ce0",
+   "renditionBytes": 7408,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 127,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-67e1f14e194d9068-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "register_dark_surface"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-TH-THEATRE-P005",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "69599150df5da39aadd8c2720a5522b00e538c9d93ccd0e96286001f4c3c8add",
+   "originalBytes": 7587,
+   "originalMime": "image/png",
+   "originalWidth": 94,
+   "originalHeight": 131,
+   "renditionSHA256": "91f3327c03cc4d52fb9e8f0d87726bc40b806178a2fb91ccae5936d241c155f8",
+   "renditionBytes": 5810,
+   "renditionMime": "image/webp",
+   "renditionWidth": 94,
+   "renditionHeight": 131,
+   "rendition": "reencoded",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-69599150df5da39a-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "Major.Brand.Icon",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "6ab8cfd3d81fd6565519d7ee5b2475c9ec8ca7b9561ddbaa112f559364200ac7",
+   "originalBytes": 7725,
+   "originalMime": "image/png",
+   "originalWidth": 235,
+   "originalHeight": 77,
+   "renditionSHA256": "5eb931a69687d27eba20ba16cb72605a95493a8e8854a7b4293c3f7a45cb0f4b",
+   "renditionBytes": 6414,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 52,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-6ab8cfd3d81fd656-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-TH-THEATRE-P014",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "737d1ace6ecbf4917fdb13ec92845464b553ed48eafed2a14a8a15781594128a",
+   "originalBytes": 18397,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 180.0,
+   "originalHeight": 78.0,
+   "renditionSHA256": "737d1ace6ecbf4917fdb13ec92845464b553ed48eafed2a14a8a15781594128a",
+   "renditionBytes": 18397,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 180.0,
+   "renditionHeight": 78.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-737d1ace6ecbf491-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-TH-THEATRE-P033",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "73d6dabc48440fcb85d8bc1c4d2bedea1ce90f2f18de70058f19755a3b5930a1",
+   "originalBytes": 18630,
+   "originalMime": "image/png",
+   "originalWidth": 300,
+   "originalHeight": 327,
+   "renditionSHA256": "f1b61fa35d129adddb90d890d9137253fe375c9a5f36b62298e7c3b9a1049ac5",
+   "renditionBytes": 8488,
+   "renditionMime": "image/webp",
+   "renditionWidth": 147,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-73d6dabc48440fcb-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-TH-THEATRE-P016",
+     "role": "parent"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "7e6ac91bf4cc53b924f6f6711dbc408720d17938b0948a474fa5982b785f5bb3",
+   "originalBytes": 2843,
+   "originalMime": "image/png",
+   "originalWidth": 56,
+   "originalHeight": 38,
+   "renditionSHA256": "f0347ca6d4b48829fe59fe5af7f420f2603cbe0fcd425cca231bc45de370e778",
+   "renditionBytes": 1870,
+   "renditionMime": "image/webp",
+   "renditionWidth": 56,
+   "renditionHeight": 38,
+   "rendition": "reencoded",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-7e6ac91bf4cc53b9-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "Major.Brand.Westgate",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "89e465e834cbfbdcbc12170db6b6c03968f058ba7fdf8c152d3787cc6a91e74e",
+   "originalBytes": 6404,
+   "originalMime": "image/gif",
+   "originalWidth": 994,
+   "originalHeight": 188,
+   "renditionSHA256": "67f60a64f4cb48dbb73407e7a0b3a619825e1dad8fd6a6ee49b3a46b08a6b32e",
+   "renditionBytes": 1620,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 30,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-89e465e834cbfbdc-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "opaque_dark_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-IND-006",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "8e6443d2d4d3741d42ab8b9e01d9ff4b7b812f9d9d357b7fdde6eb922c9a35f9",
+   "originalBytes": 48039,
+   "originalMime": "image/png",
+   "originalWidth": 300,
+   "originalHeight": 300,
+   "renditionSHA256": "6666ac927a0c2f5c939fe9c3fdac2a1923732a16a326b85c4a7bd7ee93591d7e",
+   "renditionBytes": 15088,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-8e6443d2d4d3741d-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "register_dark_surface"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-TH-THEATRE-P028",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "96686a52bc4615f496b22f7e8916a71873eeb8c75c0ff0c0985d510451390b78",
+   "originalBytes": 15343,
+   "originalMime": "image/png",
+   "originalWidth": 165,
+   "originalHeight": 63,
+   "renditionSHA256": "01ce157b41cc024d3ceb4de390380e8b53a77840e21cec0d3eff895fcdaa16f8",
+   "renditionBytes": 9242,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 61,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-96686a52bc4615f4-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "Major.Brand.Mega",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "9a2d33fb4d5f996f82c77a6c98393135e44a1eb614a5188dc188142f56eaf13b",
+   "originalBytes": 8779,
+   "originalMime": "image/jpeg",
+   "originalWidth": 238,
+   "originalHeight": 150,
+   "renditionSHA256": "23160823ba3c0d0bee12bd8775a61fb2eaec23390a2923bac8951e957ca0641d",
+   "renditionBytes": 1888,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 101,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-9a2d33fb4d5f996f-w",
+     "file": "assets/brand-logos.svg",
+     "background": "#FFFFFF",
+     "backgroundBasis": "opaque_white_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-TH-THEATRE-P001",
+     "role": "parent"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "9d7d6a6c0f17caca00a7e8348cedf11648af1cf74f82cfb4cf0a6f22bd036472",
+   "originalBytes": 4757,
+   "originalMime": "image/png",
+   "originalWidth": 384,
+   "originalHeight": 119,
+   "renditionSHA256": "20b3bd44037ac7bb3c192bcfe84df79afd302cc9964215ef935f9e6feb6e2356",
+   "renditionBytes": 3652,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 50,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-9d7d6a6c0f17caca-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "THR-B-TKPARK",
+     "role": "parent"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "9e75364c09ed9b73020906e06e39dac3840cf706c5d740bfc34932fbe786aede",
+   "originalBytes": 3784,
+   "originalMime": "image/png",
+   "originalWidth": 250,
+   "originalHeight": 59,
+   "renditionSHA256": "022adade5d8281bf5611b92734a949ce58bbce882e211ea42a78bce65b18dba4",
+   "renditionBytes": 3818,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 38,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-9e75364c09ed9b73-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "THR-B-AF-CNX",
+     "role": "parent"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "a668fd67ebdb3599c4dd0b8b9c15e985866b18b7adf656964690d94f330bd6fb",
+   "originalBytes": 18991,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 120.0,
+   "originalHeight": 130.0,
+   "renditionSHA256": "a668fd67ebdb3599c4dd0b8b9c15e985866b18b7adf656964690d94f330bd6fb",
+   "renditionBytes": 18991,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 120.0,
+   "renditionHeight": 130.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-a668fd67ebdb3599-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-IND-009",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "ab57255c87375f95456350a5d281df60659e9c39b7371ff13f130702b7a40b87",
+   "originalBytes": 40920,
+   "originalMime": "image/png",
+   "originalWidth": 450,
+   "originalHeight": 171,
+   "renditionSHA256": "aa1d62ad1141ea083dcaf6e9b961c668d3b0edf67878837a4584dd4b1e823475",
+   "renditionBytes": 11132,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 61,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-ab57255c87375f95-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-TH-THEATRE-P029",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "bbaa14c0400ee1bdc571d6b012036c1e7719344cb0892a765f1b1e97c85b4ad6",
+   "originalBytes": 60083,
+   "originalMime": "image/png",
+   "originalWidth": 254,
+   "originalHeight": 125,
+   "renditionSHA256": "6bfd3d49f9eee41deb821d802424cadd4a47fb23f696ecea2cfc3cd1d1b409da",
+   "renditionBytes": 9742,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 79,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-bbaa14c0400ee1bd-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-TH-THEATRE-P027",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "bbfe76b87c5113854afe8cc2c97145b8f9ea3ee0fbb3901b2d59cfb508e3d060",
+   "originalBytes": 4202,
+   "originalMime": "image/png",
+   "originalWidth": 168,
+   "originalHeight": 82,
+   "renditionSHA256": "3fec7da1fefd468fb65ca07d98b3c95194e3fcac7f6771c92727bb465f3c1fee",
+   "renditionBytes": 3564,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 78,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-bbfe76b87c511385-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "light_artwork_measured"
+    }
+   ],
+   "brands": [
+    {
+     "id": "Major.Brand.Esplanade",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "c38da8ac1b6ed21a9730a2c0b6821473b956eb6e3c81b78cd969996bef98d13b",
+   "originalBytes": 96783,
+   "originalMime": "image/png",
+   "originalWidth": 3414,
+   "originalHeight": 512,
+   "renditionSHA256": "469f739df5baa233be1092ee9f25cccf7293ad5b5ef89e5f5f41bd52ae0fb567",
+   "renditionBytes": 3510,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 24,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-c38da8ac1b6ed21a-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "light_artwork_measured"
+    }
+   ],
+   "brands": [
+    {
+     "id": "THR-B-ICONSIAM-HALL",
+     "role": "parent"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "c3d73f96bc98ca5aac7d613d10f242855c3561054a109c4a834d97487c188ffa",
+   "originalBytes": 18058,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 372.0,
+   "originalHeight": 531.0,
+   "renditionSHA256": "c3d73f96bc98ca5aac7d613d10f242855c3561054a109c4a834d97487c188ffa",
+   "renditionBytes": 18058,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 372.0,
+   "renditionHeight": 531.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-c3d73f96bc98ca5a-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "Major.Brand.AyutthayaCityPark",
+     "role": "shared_banner"
+    },
+    {
+     "id": "Major.Brand.Bangkapi",
+     "role": "shared_banner"
+    },
+    {
+     "id": "Major.Brand.Bluport",
+     "role": "shared_banner"
+    },
+    {
+     "id": "Major.Brand.Chanthaburi",
+     "role": "shared_banner"
+    },
+    {
+     "id": "Major.Brand.Diana",
+     "role": "shared_banner"
+    },
+    {
+     "id": "Major.Brand.Eastville",
+     "role": "shared_banner"
+    },
+    {
+     "id": "Major.Brand.Korat",
+     "role": "shared_banner"
+    },
+    {
+     "id": "Major.Brand.MajorCinema",
+     "role": "shared_banner"
+    },
+    {
+     "id": "Major.Brand.MajorCineplex",
+     "role": "brand"
+    },
+    {
+     "id": "Major.Brand.Paradise",
+     "role": "shared_banner"
+    },
+    {
+     "id": "Major.Brand.Promenade",
+     "role": "shared_banner"
+    },
+    {
+     "id": "Major.Brand.Seacon",
+     "role": "shared_banner"
+    },
+    {
+     "id": "Major.Brand.Westville",
+     "role": "shared_banner"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "c8edcacda8a7db6e4608d3dbd2ed533144e044ed0757541e30eb836dba0eebd6",
+   "originalBytes": 92572,
+   "originalMime": "image/png",
+   "originalWidth": 512,
+   "originalHeight": 512,
+   "renditionSHA256": "786d0ac1e9ccb96cc13d80116637d6b1cbade6d16ebb692c8d62f7bdda95b189",
+   "renditionBytes": 10398,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-c8edcacda8a7db6e-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "opaque_dark_edge"
+    }
+   ],
+   "brands": [
+    {
+     "id": "REG-B09",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "cacad87b7753905d1900a7a3d8e415ee15ae508f8adb453ba2c7e8d6ec1300de",
+   "originalBytes": 40230,
+   "originalMime": "image/png",
+   "originalWidth": 1151,
+   "originalHeight": 1070,
+   "renditionSHA256": "cdcc757b06908eb2d4fa0f955111278d1f059e0c9c127fe960de5a463af6ef4f",
+   "renditionBytes": 9754,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 149,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-cacad87b7753905d-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "Major.Brand.OneUltra",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "cb3c07076a11b307d8b20925398c025b541ae79ebb95acb246f34d21807e20b4",
+   "originalBytes": 38102,
+   "originalMime": "image/png",
+   "originalWidth": 948,
+   "originalHeight": 944,
+   "renditionSHA256": "7572c39a73074852720547077802fa0425e66b23c13fb0ccab364cc03d7decc5",
+   "renditionBytes": 10388,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 159,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-cb3c07076a11b307-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "REG-B01",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "cbd6c2e010eca4302fce6b426ce066285ad18dd3c0abc9132c4785f34303e2e5",
+   "originalBytes": 1563,
+   "originalMime": "image/png",
+   "originalWidth": 42,
+   "originalHeight": 42,
+   "renditionSHA256": "dabb66a1deb0b97be5f616cb0c8254f012278d1aeac7cb38fdf71fcef6e5b895",
+   "renditionBytes": 1192,
+   "renditionMime": "image/webp",
+   "renditionWidth": 42,
+   "renditionHeight": 42,
+   "rendition": "reencoded",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-cbd6c2e010eca430-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "Major.Brand.Sriracha",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "cf471933a072f387bdc3f35d8df2123cc106a0a722585c637134df5ad58bce5e",
+   "originalBytes": 16379,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 188.39,
+   "originalHeight": 60.0,
+   "renditionSHA256": "cf471933a072f387bdc3f35d8df2123cc106a0a722585c637134df5ad58bce5e",
+   "renditionBytes": 16379,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 188.39,
+   "renditionHeight": 60.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-cf471933a072f387-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "light_artwork_measured"
+    }
+   ],
+   "brands": [
+    {
+     "id": "THR-B-BITEC-LIVE",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "d2a789ea773e60e375f2170e9f27c18b85675bd71d38cfa3451f49320199538e",
+   "originalBytes": 20670,
+   "originalMime": "image/png",
+   "originalWidth": 416,
+   "originalHeight": 75,
+   "renditionSHA256": "cfe8b179cee27cec2200adb78324a27a90a473d3bc4133c0f45c246b60ba51a0",
+   "renditionBytes": 4866,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 29,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-d2a789ea773e60e3-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "light_artwork_measured"
+    }
+   ],
+   "brands": [
+    {
+     "id": "THR-B-CMU-CIC",
+     "role": "parent"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "d7521eaa71a05f4ce6442d7b270f7c29dca042b432257618d99f9ff2dde4b976",
+   "originalBytes": 140108,
+   "originalMime": "image/webp",
+   "originalWidth": 2560,
+   "originalHeight": 2312,
+   "renditionSHA256": "210abe7944cb518f123f907fed7293052ab9176b1a2e448347829b89ef578f8d",
+   "renditionBytes": 10924,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 144,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-d7521eaa71a05f4c-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-TH-THEATRE-P024",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "da3ce2602da52abec4b50792d9197945ce18b8d7a4e96954d8c134456b357926",
+   "originalBytes": 7796,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 151.0,
+   "originalHeight": 44.0,
+   "renditionSHA256": "da3ce2602da52abec4b50792d9197945ce18b8d7a4e96954d8c134456b357926",
+   "renditionBytes": 7796,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 151.0,
+   "renditionHeight": 44.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-da3ce2602da52abe-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "THR-B-QSNCC",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "df0c39faf9eff2e003accc4236b32c8c6e55ddad21c62b79ecb3c8c784dc303c",
+   "originalBytes": 3794,
+   "originalMime": "image/png",
+   "originalWidth": 133,
+   "originalHeight": 43,
+   "renditionSHA256": "58af6fb3b0f0315f0f052123a36f88c496d18c1646a07f7290394d3061c73a68",
+   "renditionBytes": 1448,
+   "renditionMime": "image/webp",
+   "renditionWidth": 133,
+   "renditionHeight": 43,
+   "rendition": "reencoded",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-df0c39faf9eff2e0-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "THR-B-PARAGON",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "e331b5d1e6daf17b9355149cb05d1f0437a8594a0fa25c71baf99288da12ea80",
+   "originalBytes": 46361,
+   "originalMime": "image/png",
+   "originalWidth": 300,
+   "originalHeight": 121,
+   "renditionSHA256": "c541a4537ac1f5221ee4fb11a49f4edc8b7d2bb4632a39f1610dcd688b596f88",
+   "renditionBytes": 3872,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 65,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-e331b5d1e6daf17b-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-IND-002",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "e747e8174c2856865cf90305d34987fe3ef4d0d782ed051436e2de6751cdf1ba",
+   "originalBytes": 14863,
+   "originalMime": "image/png",
+   "originalWidth": 400,
+   "originalHeight": 180,
+   "renditionSHA256": "34fded9a05f4c5fad27833740f6b088d285a7e0465919b515383d5ea62b21c1d",
+   "renditionBytes": 2176,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 72,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-e747e8174c285686-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "light_artwork_measured"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-IND-036",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "ea20ff7d51d90871b447d7cb6a533906fdb107f8aad2dc5102a9cca00c61dbb2",
+   "originalBytes": 549646,
+   "originalMime": "image/png",
+   "originalWidth": 6969,
+   "originalHeight": 4134,
+   "renditionSHA256": "2eb6a8f7fe812492e5d340a49f1eaa6ed15dd2ec922fa014d0c1b18d3f421db8",
+   "renditionBytes": 10278,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 95,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-ea20ff7d51d90871-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "light_artwork_measured"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-TH-THEATRE-P023",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "ec52202dba18ff85e3d9fb5a58f1cbebdf03840e81a7707524ffa5aab009ea6c",
+   "originalBytes": 6809,
+   "originalMime": "image/png",
+   "originalWidth": 165,
+   "originalHeight": 126,
+   "renditionSHA256": "b0f4fcd81c48e8dfb090db8a3f8d7a8b1dbde7f3ae01ca9c1c46a16cdd60e396",
+   "renditionBytes": 7586,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 122,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-ec52202dba18ff85-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "Major.Brand.Paragon",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "ee3838aaca493c200be2c0108cf3ecd30d12edc9c953d475374e4ed0ae0e36bc",
+   "originalBytes": 241923,
+   "originalMime": "image/png",
+   "originalWidth": 552,
+   "originalHeight": 800,
+   "renditionSHA256": "92cf7c5c31ccd4773b30a9a120b65eedfcb3b15fb3a935472ceef939234febff",
+   "renditionBytes": 6816,
+   "renditionMime": "image/webp",
+   "renditionWidth": 110,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossy-q90",
+   "symbols": [
+    {
+     "id": "logo-ee3838aaca493c20-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-IND-035",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "ef2fc6595d3142fc5fc6486a87c296e7ba25207972a5158ec336f90364b991ef",
+   "originalBytes": 5117,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 500.0,
+   "originalHeight": 115.0,
+   "renditionSHA256": "ef2fc6595d3142fc5fc6486a87c296e7ba25207972a5158ec336f90364b991ef",
+   "renditionBytes": 5117,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 500.0,
+   "renditionHeight": 115.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-ef2fc6595d3142fc-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "THR-B-IMPACT-ARENA",
+     "role": "parent"
+    },
+    {
+     "id": "THR-B-IMPACT-CHALLENGER",
+     "role": "parent"
+    },
+    {
+     "id": "THR-B-IMPACT-EXHIBITION",
+     "role": "parent"
+    },
+    {
+     "id": "THR-B-IMPACT-FORUM",
+     "role": "parent"
+    },
+    {
+     "id": "THR-B-IMPACT-PORTAL",
+     "role": "parent"
+    },
+    {
+     "id": "THR-B-IMPACT-THUNDERDOME",
+     "role": "parent"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "f149d7f8b7192cc19a118e138986f519b6b0c91d4879f23ce65714252d2eb3bf",
+   "originalBytes": 8555,
+   "originalMime": "image/png",
+   "originalWidth": 250,
+   "originalHeight": 123,
+   "renditionSHA256": "ee48e1fc6a93c20b070daf11121da0d0d959d96e0a3f6d97888b3ef525c64f55",
+   "renditionBytes": 7794,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 79,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-f149d7f8b7192cc1-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-TH-THEATRE-P011",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "f6001ee96d6542bd61eaee8bda71e8f738bc1e1aa4f5eff936f3c76d1c2d432f",
+   "originalBytes": 4744,
+   "originalMime": "image/webp",
+   "originalWidth": 260,
+   "originalHeight": 166,
+   "renditionSHA256": "d6823f796d57a1e1bd68646748b1c5c6be5e87844b854e755abf43d1aa51e429",
+   "renditionBytes": 6282,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 102,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-f6001ee96d6542bd-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "THR-B-ICC-HATYAI",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "f83ed1b258a35726b0248273c2ca5c87e581492f5c50a55216cfe4e086014de2",
+   "originalBytes": 36355,
+   "originalMime": "image/png",
+   "originalWidth": 1395,
+   "originalHeight": 820,
+   "renditionSHA256": "fefb9d206479fd8d7f4f24a0868a40eaa8c6dc2a8da3d009f300100c4e3974ae",
+   "renditionBytes": 5722,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 94,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-f83ed1b258a35726-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-IND-003",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "f90f47952e861d0585fa1d6af23d49db4abc595f828c0899e085a9d3e827aa48",
+   "originalBytes": 1898,
+   "originalMime": "image/svg+xml",
+   "originalWidth": 172.0,
+   "originalHeight": 30.0,
+   "renditionSHA256": "f90f47952e861d0585fa1d6af23d49db4abc595f828c0899e085a9d3e827aa48",
+   "renditionBytes": 1898,
+   "renditionMime": "image/svg+xml",
+   "renditionWidth": 172.0,
+   "renditionHeight": 30.0,
+   "rendition": "original",
+   "encoding": "original",
+   "symbols": [
+    {
+     "id": "logo-f90f47952e861d05-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "light_artwork_measured"
+    }
+   ],
+   "brands": [
+    {
+     "id": "CIN-TH-THEATRE-P031",
+     "role": "brand"
+    }
+   ]
+  },
+  {
+   "originalSHA256": "fd0bcea9023fa67d6574152c2dbdcce2402a7b11e0110e22c14d0117d09c885f",
+   "originalBytes": 10400,
+   "originalMime": "image/png",
+   "originalWidth": 250,
+   "originalHeight": 272,
+   "renditionSHA256": "c6aa9bbdfe5c73635f1a2bdea2948600ee794a7b3001752bbe083fdcc661a444",
+   "renditionBytes": 4718,
+   "renditionMime": "image/webp",
+   "renditionWidth": 147,
+   "renditionHeight": 160,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-fd0bcea9023fa67d-d",
+     "file": "assets/brand-logos.svg",
+     "background": "#182327",
+     "backgroundBasis": "light_artwork_measured"
+    }
+   ],
+   "brands": [
+    {
+     "id": "THR-B-UNION",
+     "role": "brand"
+    }
+   ]
+  }
+ ],
+ "notShown": [
+  {
+   "id": "SF-B01",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "SF-B02",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "SF-B03",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "SF-B04",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "REG-B03",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "REG-B04",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "REG-B05",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "REG-B06",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "REG-B07",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "REG-B08",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "REG-B13",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-TH-THEATRE-P002",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-TH-THEATRE-P003",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-TH-THEATRE-P004",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-TH-THEATRE-P006",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-TH-THEATRE-P007",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-TH-THEATRE-P008",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-TH-THEATRE-P009",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-TH-THEATRE-P010",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-TH-THEATRE-P012",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-TH-THEATRE-P017",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-TH-THEATRE-P018",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-TH-THEATRE-P022",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-TH-THEATRE-P025",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-TH-THEATRE-P030",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-TH-THEATRE-P034",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-TH-THEATRE-P035",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-TH-THEATRE-P036",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-TH-THEATRE-P037",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-TH-THEATRE-P038",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-TH-THEATRE-P039",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-TH-THEATRE-P040",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-TH-THEATRE-P041",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-TH-THEATRE-P043",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-TH-THEATRE-P044",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-IND-004",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-IND-010",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-IND-011",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-IND-012",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-IND-013",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-IND-014",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-IND-015",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-IND-016",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-IND-017",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-IND-018",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-IND-021",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-IND-022",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-IND-023",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-IND-034",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-IND-037",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-IND-038",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-IND-039",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-IND-040",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-IND-042",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-IND-043",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-IND-044",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "THR-B-GOETHE",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "THR-B-NST-PAO",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "THR-B-MCC-BANGKAPI",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "THR-B-MCC-NGAMWONGWAN",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "THR-B-MCC-BANGKAE",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "THR-B-MCC-KORAT",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "THR-B-OPENSCHOOL",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "THR-B-POA",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "THR-B-MAIELIE",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-R2-B-54bbf699e6",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-R2-B-afc4d04054",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-R2-B-3696463ba6",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-R2-B-5c838db9f7",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-R2-B-442b493336",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-R2-B-b03bafb441",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-R2-B-1d5ca4956a",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-R2-B-82e8fcf456",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-R2-B-397f2334b5",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-R2-B-b6858f8dde",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  },
+  {
+   "id": "CIN-R2-B-a1aa637eb5",
+   "reason": "no_file_in_register",
+   "status": "not_found"
+  }
+ ]
+}

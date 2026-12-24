@@ -153,7 +153,6 @@
   }
  ],
  "point": {
-  "strict": true,
   "own": [
    "published_point_cited",
    "osm_element_matched",
@@ -161,6 +160,13 @@
   ],
   "host": [
    "host_venue_linked"
+  ],
+  "unverified": [
+   "unselected_source_point"
+  ],
+  "raw": [
+   "raw_source_latitude",
+   "raw_source_longitude"
   ]
  },
  "venueLinks": [
@@ -173,6 +179,21 @@
    ]
   }
  ],
+ "logos": {
+  "status": {
+   "collected": "own",
+   "not_collected": "none",
+   "not_found": "none"
+  },
+  "rolePattern": "^(brand_primary|parent_host · official · ใช้ตรา|parent_host)",
+  "roles": {
+   "brand_primary": "brand",
+   "parent_host · official · ใช้ตรา": "shared_banner",
+   "parent_host": "parent"
+  },
+  "darkPattern": "พื้น dark",
+  "ownerPattern": "^parent_host(?: · official)? · (?:ใช้)?ตรา\\s*(.+?)(?: (?:ผู้ดำเนินการ|ที่ผู้ดำเนินการ|สถานที่ต้นสังกัด|จากหน้า).*)?$"
+ },
  "personLabel": "โรงภาพยนตร์ (ไม่แสดงชื่อบุคคล)",
  "grain": "one listing of the research master (02_STORES): a cinema or theatre site a source lists — an operator's own page or a venue's own page — not a field-verified site",
  "countRuleTh": "นับหนึ่งรายการต่อสถานที่ฉายภาพยนตร์หรือโรงละครที่แหล่งยังระบุ ที่ระบุจังหวัดได้ ไม่รวมแห่งที่เลิกหรือปิดแล้ว",
@@ -180,7 +201,7 @@
  "limitations": [
   "Listings are source observations (operators' own pages and venues' own pages), not field-verified operating cinemas and theatres.",
   "Coverage is what the research collected, not a census of every one of the cinemas and theatres in Thailand.",
-  "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+  "A point is the one the research master selected for the listing from its source, the reference point of the place the listing stands in, or a point the master records without having selected it (drawn as “position not verified”) — never a surveyed entrance or unit.",
   "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
   "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
   "Do not infer sales, footfall, income or demand from presence."
