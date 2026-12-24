@@ -1,7 +1,7 @@
 {
   "name": "Cinema and Theatre · CityMETER",
   "short_name": "Cinema and Theatre",
-  "description": "ถ้าจะเปิดโรงภาพยนตร์ที่นี่ จะอยู่ข้างใคร — แผนที่ 3 มิติของโรงภาพยนตร์ทั่วไทย",
+  "description": "ถ้าจะเปิดโรงภาพยนตร์ที่นี่ จะอยู่ข้างใคร — แผนที่ 3 มิติของรายการโรงภาพยนตร์ในทะเบียนวิจัย CityMETER",
   "lang": "th",
   "start_url": "./",
   "scope": "./",

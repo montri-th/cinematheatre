@@ -2,8 +2,8 @@
   "schemaVersion": "1.3.0",
   "documentType": "product-brief",
   "productId": "citymeter-cinema-theatre",
-  "productVersion": "0.1.0",
-  "updatedOn": "2026-12-24",
+  "productVersion": "0.2.0",
+  "updatedOn": "2026-12-25",
   "language": "th-TH",
   "languages": [
     "th",
@@ -13,13 +13,13 @@
   "repository": "https://github.com/montri-th/cinematheatre",
   "liveUrl": "https://montri-th.github.io/cinematheatre/",
   "citymeterPagesUrl": "https://citymeter.pages.dev/cinematheatre/",
-  "releaseTag": "20261224-r1",
+  "releaseTag": "20261225-r1",
   "delivery": {
-    "cacheTag": "?v=20261224-r1"
+    "cacheTag": "?v=20261225-r1"
   },
   "shell": {
     "name": "citymeter-shell",
-    "version": "0.7.7"
+    "version": "0.7.8"
   },
   "builtFrom": {
     "repository": "https://github.com/montri-th/opticalshops",
@@ -40,11 +40,22 @@
     "rows": "the focused selection: pins, counters, table",
     "scopeRows": "filters before any area selection: the first finding's denominator, the choropleth, the charts, exclusive/shared",
     "cohorts": {
+      "all": 390,
       "listed": 363,
       "review": 27,
-      "default": "listed"
-    }
+      "default": "all"
+    },
+    "totals": "area totals, brand counts and the first finding leave out duplicates and parts of a listed place (nonAdditive)"
   },
+  "everyListing": {
+    "rule": "every listing of the research register is shown with its status (at the owner's request, release 0.2.0)",
+    "records": 390,
+    "passTheCountRule": 363,
+    "withoutAProvince": 0,
+    "outOfTotals": 1,
+    "positionNotVerified": 8
+  },
+  "areaMeasure": "brands; one brand's outlets when the filters leave exactly one brand (at the owner's request, release 0.2.0); an area at zero gets no map label",
   "firstAha": {
     "rule": "share of distinct brands held by the three registry neighbourhoods with most brands (union, a brand counted once), per selection",
     "fixtures": {
@@ -59,18 +70,36 @@
         "ย่านบางกะปิ (แกนการค้าลาดพร้าว)"
       ],
       "brands": 13,
-      "totalBrands": 131,
-      "outlets": 14,
-      "totalOutlets": 363
+      "totalBrands": 150,
+      "listings": 14,
+      "totalListings": 389
     },
     "camera": "city preset (pitch 56, bearing 28) framing the three, the bottom edge above the legend (pitchedPadding)"
+  },
+  "venueCampus": {
+    "rule": "a listing in a mall shows every building of the mall's checked site (at the owner's request, release 0.2.0)",
+    "module": "js/shell/venue-campus.js",
+    "ownedBy": "the shared shell (citymeter-shell 0.7.8): never edited in one repository",
+    "sites": {
+      "path": "../shoppingcenter/data/venue-sites.json",
+      "from": "CityMETER · Shopping Center",
+      "count": 394,
+      "checked": [
+        "2026-11-06",
+        "2026-12-16"
+      ]
+    },
+    "buildings": "the basemap's OpenStreetMap buildings; CityMETER's own only where OpenStreetMap has none",
+    "heights": "basemap or modelled heights, for the picture: not a measurement",
+    "notDrawn": "a shop's unit inside the mall",
+    "withoutASite": "the building the mall's own point stands in"
   },
   "data": {
     "master": {
       "title": "CityMETER Cinema and theatre Thailand — Research Master",
       "tab": "02_STORES",
-      "exportSha256": "01e69332b44f96a4d39a5916e106d4090e3b5f4a293c7957d7fd567825701fbb",
-      "exportedOn": "2026-12-24",
+      "exportSha256": "c0921d4b916fc96a185c0052ec2de6e763b01a70e5e47ce52bc119052c0ca687",
+      "exportedOn": "2026-12-25",
       "rows": 390
     },
     "countRule": {
@@ -78,44 +107,56 @@
       "en": "One count per cinema or theatre site a source still lists, with a province; sites that have closed are not counted."
     },
     "files": {
-      "data/shops.json": "6de7093c9dd4420d933b179e6e6c5d8ba8bc768524a0e2242f0a2919d83d45b7",
-      "data/neighborhoods.geojson": "c125882673bffcafb13729aaf9485d1eb01a84bec922e37049701ad9dba3997c",
-      "data/provinces.geojson": "0a8a515616bc343e7298d7c7172b47c823906bd7a07e3beee4973a2822debe69",
-      "data/venue-buildings.geojson": "7418ef3ab5c1ec94c8f686b198330d054bd13810a79cc98d02c419036b0cb1a3",
-      "data/brand-logos.json": "441c9787fa94d9d0b81616d7eb06fc1b1904bc81a3ce5c74c8fba97024dd8905",
-      "data/venue-logos.json": "cca92a0f51b0cce79bf5e2a31414e4e471b762bbafb9591859ba3ad7686e2e0e"
+      "data/shops.json": "a7af05c679f5d052fd19417b6086e1b3ef7c470c361a18da786d912c56cfb9ab",
+      "data/neighborhoods.geojson": "3465d814828723640a6b1a836ca21ece4f7f0e3e75cdfa2f9373842c9ac20534",
+      "data/provinces.geojson": "4402ac8a11e804e19785db36f01ec362dee808b31b4ed7727f065a9a6be7cf1c",
+      "data/venue-buildings.geojson": "8ad77e047b635c67da5fac7b790c39f0cdc205aaa5c65c5eedb5469e4299a113",
+      "data/brand-logos.json": "ab2b096213954f499c6b695122c1eac097531236fa00e3d8a4f3ce6ef19ae643",
+      "data/venue-logos.json": "1d0dd2b092483c040c0f328a1be218a726d14e77fa35ec6ca54c2614da651b9a",
+      "assets/brand-logos.svg": "9c43e873ef0c7910fecc29bc10428f1b9efd641d8d3c9da41bc194243b2f6754",
+      "assets/venue-logos.svg": "bff8e0a7451aebfa9573bd1d6d47d6f3937dfd18c523ceea5b4257be1f65e99b",
+      "assets/brand-logos-manifest.json": "9f44faa706234d5cd2b2cfe742faa9a25c89f9004d013d919086a0f01fa3bb2a"
     },
     "counts": {
       "records": 390,
       "listed": 363,
+      "waiting": 27,
+      "withProvince": 390,
+      "outOfTotals": 1,
+      "placed": 301,
+      "placedBy": {
+        "venue": 202,
+        "own": 91,
+        "unverified": 8
+      },
+      "brands": 150,
+      "listedBrands": 131,
+      "provinces": 72,
+      "venues": 194,
+      "neighbourhoods": 70,
+      "inNeighbourhoods": 97,
+      "segments": {
+        "chain": 257,
+        "regional": 21,
+        "independent": 42,
+        "theatre": 68,
+        "other": 1
+      },
       "review": {
         "closed": 14,
         "historical": 12,
         "duplicate": 1
-      },
-      "listedPlaced": 293,
-      "placedBy": {
-        "venue": 202,
-        "own": 91
-      },
-      "brands": 131,
-      "provinces": 72,
-      "venues": 194,
-      "neighbourhoods": 70,
-      "listedInNeighbourhoods": 97,
-      "segments": {
-        "chain": 254,
-        "regional": 16,
-        "theatre": 63,
-        "independent": 29,
-        "other": 1
       }
+    },
+    "sourceLinksWithheld": {
+      "telephone": 2,
+      "account_handle": 4
     },
     "checkedRange": [
       "2026-11-13",
       "2026-11-13"
     ],
-    "exportedOn": "2026-12-24"
+    "exportedOn": "2026-12-25"
   },
   "areaContext": {
     "measure": "population",
@@ -125,18 +166,36 @@
     "en": "Registered population",
     "rule": "context for the area, never a number of customers; no forecast; one definition per line"
   },
+  "logos": {
+    "brands": {
+      "onPage": 151,
+      "withMark": 75,
+      "ownMark": 39,
+      "markOfAnotherParty": 36,
+      "notShown": {
+        "no_file_in_register": 76
+      },
+      "spriteBytes": 590134
+    },
+    "venues": {
+      "withMark": 57,
+      "of": 194
+    },
+    "rights": "marks belong to their owners; collecting a file is not a trademark licence"
+  },
   "notPublished": [
     "telephone numbers",
     "street addresses",
+    "e-mail addresses",
+    "LINE accounts and personal accounts, also inside a source link (the site is named instead)",
     "personal names",
     "researcher notes",
-    "links into the research workspace",
-    "brand and venue logos (this release)"
+    "links into the research workspace"
   ],
   "limitations": [
     "Listings are source observations (operators' own pages and venues' own pages), not field-verified operating cinemas and theatres.",
     "Coverage is what the research collected, not a census of every one of the cinemas and theatres in Thailand.",
-    "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+    "A point is the one the research master selected for the listing from its source, the reference point of the place the listing stands in, or a point the master records without having selected it (drawn as “position not verified”) — never a surveyed entrance or unit.",
     "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
     "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
     "Do not infer sales, footfall, income or demand from presence."
