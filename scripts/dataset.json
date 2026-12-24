@@ -17,6 +17,7 @@
   "address",
   "host_address"
  ],
+ "venueLinkReviewed": "candidate_confirmed_by_citymeter_review",
  "listed": [
   {
    "count_role": [
@@ -175,7 +176,8 @@
    "status": "common_retail_venue_link_status",
    "ok": [
     "host_venue_linked",
-    "host_identity_verified_no_selected_point"
+    "host_identity_verified_no_selected_point",
+    "candidate_confirmed_by_citymeter_review"
    ]
   }
  ],

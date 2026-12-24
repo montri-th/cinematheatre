@@ -2,7 +2,7 @@
   "schemaVersion": "1.3.0",
   "documentType": "product-brief",
   "productId": "citymeter-cinema-theatre",
-  "productVersion": "0.2.0",
+  "productVersion": "0.2.1",
   "updatedOn": "2026-12-25",
   "language": "th-TH",
   "languages": [
@@ -13,9 +13,9 @@
   "repository": "https://github.com/montri-th/cinematheatre",
   "liveUrl": "https://montri-th.github.io/cinematheatre/",
   "citymeterPagesUrl": "https://citymeter.pages.dev/cinematheatre/",
-  "releaseTag": "20261225-r1",
+  "releaseTag": "20261225-r2",
   "delivery": {
-    "cacheTag": "?v=20261225-r1"
+    "cacheTag": "?v=20261225-r2"
   },
   "shell": {
     "name": "citymeter-shell",
@@ -69,9 +69,9 @@
         "เมืองทองธานี–อิมแพ็ค",
         "ย่านบางกะปิ (แกนการค้าลาดพร้าว)"
       ],
-      "brands": 13,
+      "brands": 14,
       "totalBrands": 150,
-      "listings": 14,
+      "listings": 15,
       "totalListings": 389
     },
     "camera": "city preset (pitch 56, bearing 28) framing the three, the bottom edge above the legend (pitchedPadding)"
@@ -94,11 +94,73 @@
     "notDrawn": "a shop's unit inside the mall",
     "withoutASite": "the building the mall's own point stands in"
   },
+  "venueLinks": {
+    "rule": "by venue id, only where the research register records the link as confirmed; never a candidate, never a name",
+    "listings": 220,
+    "passTheCountRule": 220,
+    "confirmedByTheReviewOfPublicTenantRosters": 17,
+    "onTheVenuesReferencePoint": 204,
+    "venues": 211
+  },
+  "changes": {
+    "from": "0.2.0",
+    "sheetReadOn": [
+      "2026-12-25",
+      "2026-12-25"
+    ],
+    "figures": {
+      "inVenue": [
+        203,
+        220
+      ],
+      "listedInVenue": [
+        203,
+        220
+      ],
+      "venues": [
+        194,
+        211
+      ],
+      "noPoint": [
+        89,
+        87
+      ],
+      "listedNoPoint": [
+        64,
+        62
+      ],
+      "marks": [
+        75,
+        76
+      ],
+      "venueMarks": [
+        57,
+        61
+      ],
+      "inHoods": [
+        97,
+        99
+      ],
+      "hoods": [
+        70,
+        71
+      ]
+    },
+    "kindOfSourceCorrected": {
+      "keptBySomebodyElse": 4,
+      "distributorsListOfDealers": 0
+    },
+    "marks": {
+      "marginLeftOut": 0,
+      "notUsedBecauseThePictureShowsATelephoneNumber": 0
+    },
+    "byReview": 17
+  },
   "data": {
     "master": {
       "title": "CityMETER Cinema and theatre Thailand — Research Master",
       "tab": "02_STORES",
-      "exportSha256": "c0921d4b916fc96a185c0052ec2de6e763b01a70e5e47ce52bc119052c0ca687",
+      "exportSha256": "41c6556d49ec94ed492af229f13e198585491944ef828c092eac5ffb5ccd8f55",
       "exportedOn": "2026-12-25",
       "rows": 390
     },
@@ -107,15 +169,15 @@
       "en": "One count per cinema or theatre site a source still lists, with a province; sites that have closed are not counted."
     },
     "files": {
-      "data/shops.json": "a7af05c679f5d052fd19417b6086e1b3ef7c470c361a18da786d912c56cfb9ab",
-      "data/neighborhoods.geojson": "3465d814828723640a6b1a836ca21ece4f7f0e3e75cdfa2f9373842c9ac20534",
-      "data/provinces.geojson": "4402ac8a11e804e19785db36f01ec362dee808b31b4ed7727f065a9a6be7cf1c",
-      "data/venue-buildings.geojson": "8ad77e047b635c67da5fac7b790c39f0cdc205aaa5c65c5eedb5469e4299a113",
-      "data/brand-logos.json": "ab2b096213954f499c6b695122c1eac097531236fa00e3d8a4f3ce6ef19ae643",
-      "data/venue-logos.json": "1d0dd2b092483c040c0f328a1be218a726d14e77fa35ec6ca54c2614da651b9a",
-      "assets/brand-logos.svg": "9c43e873ef0c7910fecc29bc10428f1b9efd641d8d3c9da41bc194243b2f6754",
-      "assets/venue-logos.svg": "bff8e0a7451aebfa9573bd1d6d47d6f3937dfd18c523ceea5b4257be1f65e99b",
-      "assets/brand-logos-manifest.json": "9f44faa706234d5cd2b2cfe742faa9a25c89f9004d013d919086a0f01fa3bb2a"
+      "data/shops.json": "ea62185f0ae611163a6d35319664ddea062f9de715719f52621bd21d881d5848",
+      "data/neighborhoods.geojson": "a394c5b7341001f0a31daab3d5698ecefb4e41ed0472b998a7c857e16f0d6e43",
+      "data/provinces.geojson": "136ca280e53e42bd6b2bf97ef927f52952c6b7e1fe2c97560d46d94c942562b4",
+      "data/venue-buildings.geojson": "6bd066713921ca448456f80f5669bca01c25a15d149e00c8b9e869beabc410dc",
+      "data/brand-logos.json": "b90d0398c02d53b52c26cd12d1e130954e1552fe20b6e33333ade66821c55cd8",
+      "data/venue-logos.json": "839ef9242567552b907a6f73fbbf16ae2eda3f186820d562271e6ab0f628eff3",
+      "assets/brand-logos.svg": "4a0731c9e0dbcf3517e0efa6dfa94468e1874790c431a6ae6d08486a70d54214",
+      "assets/venue-logos.svg": "281c37dcc69a963f8fb9be821095a417217fb156bb2d403fe251ba6015cf4cd2",
+      "assets/brand-logos-manifest.json": "07ae298d9c92a5f50844f959bc7ffedd2a20a70c6b7b186321f50204dec22d75"
     },
     "counts": {
       "records": 390,
@@ -123,18 +185,18 @@
       "waiting": 27,
       "withProvince": 390,
       "outOfTotals": 1,
-      "placed": 301,
+      "placed": 303,
       "placedBy": {
-        "venue": 202,
+        "venue": 204,
         "own": 91,
         "unverified": 8
       },
       "brands": 150,
       "listedBrands": 131,
       "provinces": 72,
-      "venues": 194,
-      "neighbourhoods": 70,
-      "inNeighbourhoods": 97,
+      "venues": 211,
+      "neighbourhoods": 71,
+      "inNeighbourhoods": 99,
       "segments": {
         "chain": 257,
         "regional": 21,
@@ -169,17 +231,18 @@
   "logos": {
     "brands": {
       "onPage": 151,
-      "withMark": 75,
-      "ownMark": 39,
+      "withMark": 76,
+      "ownMark": 40,
       "markOfAnotherParty": 36,
       "notShown": {
-        "no_file_in_register": 76
+        "no_file_in_register": 75
       },
-      "spriteBytes": 590134
+      "marginLeftOut": 0,
+      "spriteBytes": 601911
     },
     "venues": {
-      "withMark": 57,
-      "of": 194
+      "withMark": 61,
+      "of": 211
     },
     "rights": "marks belong to their owners; collecting a file is not a trademark licence"
   },
