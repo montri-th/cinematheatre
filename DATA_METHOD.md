@@ -1,6 +1,6 @@
 # Data and method
 
-CityMETER · Cinema and Theatre รุ่น 0.3.0 · ชุดข้อมูล Cinema and Theatre Thailand · แหล่ง ชีตวิจัย CityMETER (`research.TH.cinema_theatre` แท็บ `02_STORES`) · อ่านชีต 25 ธ.ค. 2569 · ตรวจรายการระหว่าง 13 พ.ย. 2569 · ขอบเขต ทั้งประเทศ จังหวัด เขต/อำเภอ แขวง/ตำบล และย่านตามทะเบียนย่านกลาง CityMETER
+CityMETER · Cinema and Theatre รุ่น 0.3.1 · ชุดข้อมูล Cinema and Theatre Thailand · แหล่ง ชีตวิจัย CityMETER (`research.TH.cinema_theatre` แท็บ `02_STORES`) · อ่านชีต 25 ธ.ค. 2569 · ตรวจรายการระหว่าง 13 พ.ย. 2569 · ขอบเขต ทั้งประเทศ จังหวัด เขต/อำเภอ แขวง/ตำบล และย่านตามทะเบียนย่านกลาง CityMETER
 
 ไฟล์ส่งออกของชีตวิจัยอยู่นอก repo (SHA-256 `41c6556d49ec94ed492af229f13e198585491944ef828c092eac5ffb5ccd8f55` · 390 แถว) หน้าเว็บอ่านเฉพาะช่องที่ต้องใช้ ไม่มีเบอร์โทร ที่อยู่ หรือชื่อบุคคล
 
