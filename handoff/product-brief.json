@@ -2,7 +2,7 @@
   "schemaVersion": "1.3.0",
   "documentType": "product-brief",
   "productId": "citymeter-cinema-theatre",
-  "productVersion": "0.3.10",
+  "productVersion": "0.3.11",
   "updatedOn": "2027-01-01",
   "language": "th-TH",
   "languages": [
@@ -13,13 +13,13 @@
   "repository": "https://github.com/montri-th/cinematheatre",
   "liveUrl": "https://montri-th.github.io/cinematheatre/",
   "citymeterPagesUrl": "https://citymeter.pages.dev/cinematheatre/",
-  "releaseTag": "20270101-r1",
+  "releaseTag": "20270101-r4",
   "delivery": {
-    "cacheTag": "?v=20270101-r1"
+    "cacheTag": "?v=20270101-r4"
   },
   "shell": {
     "name": "citymeter-shell",
-    "version": "0.14.0"
+    "version": "0.15.0"
   },
   "builtFrom": {
     "repository": "https://github.com/montri-th/opticalshops",
@@ -53,7 +53,7 @@
     "passTheCountRule": 363,
     "withoutAProvince": 0,
     "outOfTotals": 1,
-    "positionNotVerified": 8
+    "positionNotVerified": 9
   },
   "areaMeasure": "neighbourhoods and provinces count brands; districts and subdistricts count listings; one brand's outlets when the filters leave exactly one brand (at the owner's request, release 0.2.0); an area at zero gets no map label",
   "areaLevels": {
@@ -67,9 +67,9 @@
     },
     "listings": {
       "withProvince": 390,
-      "withDistrict": 295,
-      "withSubdistrict": 295,
-      "withoutAUsablePoint": 95,
+      "withDistrict": 305,
+      "withSubdistrict": 305,
+      "withoutAUsablePoint": 85,
       "pointInAnotherDistrict": 0,
       "pointOutsideTheOutlines": 0
     }
@@ -103,18 +103,18 @@
     "rule": "share of distinct brands held by the three registry neighbourhoods with most brands (union, a brand counted once), per selection; under 25 % the three provinces with most listings",
     "fixtures": {
       "areas": [
-        "CMN-TH-0001",
         "CMN-TH-X7CF5E9C928",
+        "CMN-TH-0001",
         "CMN-TH-X75DE24017E"
       ],
       "names": [
-        "สยาม",
         "เมืองทองธานี–อิมแพ็ค",
+        "สยาม",
         "ย่านบางกะปิ (แกนการค้าลาดพร้าว)"
       ],
-      "brands": 14,
+      "brands": 15,
       "totalBrands": 150,
-      "listings": 15,
+      "listings": 16,
       "totalListings": 389
     },
     "camera": "city preset (pitch 56, bearing 28) framing the three, the bottom edge above the legend (pitchedPadding)"
@@ -162,8 +162,8 @@
     "master": {
       "title": "CityMETER Cinema and theatre Thailand — Research Master",
       "tab": "02_STORES",
-      "exportSha256": "41c6556d49ec94ed492af229f13e198585491944ef828c092eac5ffb5ccd8f55",
-      "exportedOn": "2026-12-25",
+      "exportSha256": "b011d03c00e21748f082532a52af267ff5169d331d65c4c2f67084997f501bf3",
+      "exportedOn": "2027-01-01",
       "rows": 390
     },
     "countRule": {
@@ -171,10 +171,10 @@
       "en": "One count per cinema or theatre site a source still lists, with a province; sites that have closed are not counted."
     },
     "files": {
-      "data/shops.json": "ea62185f0ae611163a6d35319664ddea062f9de715719f52621bd21d881d5848",
-      "data/neighborhoods.geojson": "a394c5b7341001f0a31daab3d5698ecefb4e41ed0472b998a7c857e16f0d6e43",
-      "data/provinces.geojson": "136ca280e53e42bd6b2bf97ef927f52952c6b7e1fe2c97560d46d94c942562b4",
-      "data/venue-buildings.geojson": "6bd066713921ca448456f80f5669bca01c25a15d149e00c8b9e869beabc410dc",
+      "data/shops.json": "c90c1bcb623d87a8d94951b3c56a93a39892d9a4bdd212361fd80e99d1cdc771",
+      "data/neighborhoods.geojson": "fd1dbe93284f4d11b7e58638e32ecb74e9b1c8e80baad28611863806bd2cc028",
+      "data/provinces.geojson": "c53957d13d552570f7331b2c7cc0943a9dbba20f9555aa31e0ff2239dcbdc6b9",
+      "data/venue-buildings.geojson": "772fde149851bf88d950bb81025d70eef90e452f4e04bc7d639545f565274126",
       "data/brand-logos.json": "b90d0398c02d53b52c26cd12d1e130954e1552fe20b6e33333ade66821c55cd8",
       "data/venue-logos.json": "839ef9242567552b907a6f73fbbf16ae2eda3f186820d562271e6ab0f628eff3",
       "assets/brand-logos.svg": "4a0731c9e0dbcf3517e0efa6dfa94468e1874790c431a6ae6d08486a70d54214",
@@ -187,18 +187,19 @@
       "waiting": 27,
       "withProvince": 390,
       "outOfTotals": 1,
-      "placed": 303,
+      "placed": 314,
       "placedBy": {
+        "unverified": 9,
         "venue": 204,
         "own": 91,
-        "unverified": 8
+        "host": 10
       },
       "brands": 150,
       "listedBrands": 131,
       "provinces": 72,
       "venues": 211,
-      "neighbourhoods": 71,
-      "inNeighbourhoods": 99,
+      "neighbourhoods": 91,
+      "inNeighbourhoods": 123,
       "segments": {
         "chain": 257,
         "regional": 21,
@@ -220,7 +221,7 @@
       "2026-11-13",
       "2026-11-13"
     ],
-    "exportedOn": "2026-12-25"
+    "exportedOn": "2027-01-01"
   },
   "areaContext": {
     "measure": "population",
